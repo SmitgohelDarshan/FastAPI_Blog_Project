@@ -46,8 +46,8 @@ By the end of this build, the application is designed to support:
 
 ## 🗺️ Course & Feature Roadmap
 
-| Stage | Focus Area | Status |
-| :--- | :--- | :---: |
+| Stage | Focus Area
+| :--- | :--- |
 | **01** | Project setup, basic JSON & HTML routes, automatic API docs 
 | **02** | Jinja2 templates, layout inheritance, light/dark mode & frontend JS
 | **03** | Path parameters, error handling & Pydantic request/response schemas

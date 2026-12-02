@@ -105,5 +105,6 @@ fastapi-blog/
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/](https://github.com/)<SmitgohelDarshan>/<FastAPI_Blog_Project>.git
-cd <FastAPI_Blog_Project>
+git clone [https://github.com/](https://github.com/)SmitgohelDarshan/FastAPI_Blog_Project.git
+cd FastAPI_Blog_Project
+```

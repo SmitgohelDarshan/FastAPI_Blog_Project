@@ -97,6 +97,7 @@ fastapi-blog/
 ├── tests/                  # Pytest test suite
 ├── pyproject.toml          # Project metadata & dependencies
 └── README.md               # Repository overview & setup guide
+```
 
 ---
 

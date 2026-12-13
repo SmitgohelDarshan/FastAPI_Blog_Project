@@ -1,0 +1,33 @@
+# Python virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Version control
+.git/
+
+# Local environment/secrets (set these as deployment environment variables)
+.env
+.env.*
+
+# Local development database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
+
+.python-version
+
+tests/
+
+build/
+dist/
+wheels/
+*.egg-info
